@@ -1,0 +1,53 @@
+{
+  "vk": {
+    "group_token": "PUT_YOUR_VK_GROUP_TOKEN_HERE",
+    "group_id": 123456789,
+    "allowed_peer_id": 2000000001
+  },
+  "github": {
+    "owner": "igareck",
+    "repo": "vpn-configs-for-russia",
+    "branch": "main",
+    "api_token": "PUT_YOUR_GITHUB_TOKEN_HERE"
+  },
+  "bot": {
+    "timezone": "Europe/Moscow",
+    "refresh_interval_minutes": 180,
+    "background_check_interval_seconds": 300,
+    "send_mode": "file",
+    "ignore_other_chats_silently": true,
+    "log_level": "INFO"
+  },
+  "subscriptions": {
+    "white1": {
+      "title": "White 1",
+      "path": "Vless-Reality-White-Lists-Rus-Mobile.txt",
+      "output_name": "white1.txt",
+      "description": "mobile white 1"
+    },
+    "white2": {
+      "title": "White 2",
+      "path": "Vless-Reality-White-Lists-Rus-Mobile-2.txt",
+      "output_name": "white2.txt",
+      "description": "mobile white 2"
+    },
+    "checked": {
+      "title": "Checked",
+      "path": "WHITE-CIDR-RU-checked.txt",
+      "output_name": "checked.txt",
+      "description": "checked"
+    },
+    "all": {
+      "title": "All",
+      "path": "WHITE-CIDR-RU-all.txt",
+      "output_name": "all.txt",
+      "description": "all"
+    },
+    "sni": {
+      "title": "SNI",
+      "path": "WHITE-SNI-RU-all.txt",
+      "output_name": "sni.txt",
+      "description": "sni"
+    }
+  }
+}
